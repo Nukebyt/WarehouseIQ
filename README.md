@@ -33,6 +33,10 @@ WarehouseIQ is an enterprise-grade analytics solution designed to optimize wareh
 
 ---
 
+## 🎥 Live Interactive Preview
+
+![WarehouseIQ Interactive Dashboard Demo](assets/dashboard-demo.gif)
+
 ## 🛠️ Data Model & Relational Architecture
 
 The underlying dataset consists of 10 relational tables arranged in an optimized **Star Schema**:
