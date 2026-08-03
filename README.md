@@ -83,15 +83,4 @@ WarehouseIQ/
 ```
 
 ---
-
-## 🌐 Live Web Demo (No Power BI Required)
-
-To demonstrate this project on web browsers or devices without Power BI Desktop installed, an interactive lightweight web app replica is included in the `web_demo/` directory.
-
-### Quick Start:
-1. Navigate to the `web_demo/` folder.
-2. Open `index.html` in any web browser (Chrome, Edge, Firefox, Safari).
-3. Experience dynamic KPI updates, chart interactivity, and filter toggles built with **Chart.js** and clean CSS grid design.
-
----
 *Created as part of the WarehouseIQ Operations & Predictive Analytics Suite.*
