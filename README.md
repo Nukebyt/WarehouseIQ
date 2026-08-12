@@ -18,6 +18,27 @@ WarehouseIQ is an enterprise-grade analytics solution designed to optimize wareh
 
 ---
 
+## 🎯 Key Performance Indicators (KPIs) and Why We Chose Them
+
+* **Total Orders**
+  - Tracks overall business volume and gives a baseline for measuring fulfillment efficiency, revenue contribution, and operational workload.
+* **Completed Orders**
+  - Shows successful fulfillment output, separating actual throughput from orders still pending, delayed, or cancelled.
+* **On-Time Dispatch Rate**
+  - Measures fulfillment reliability and customer service performance. This KPI is central because reducing delays improves customer satisfaction and lowers expediting costs.
+* **Total Revenue**
+  - Connects operational performance to financial impact, helping stakeholders quantify the business value of inventory and dispatch improvements.
+* **Avg Order Processing Time**
+  - Reveals operational efficiency across the warehouse floor. Lower processing time points to better picking, packing, and dispatch coordination.
+* **Stockout Alert Count**
+  - Identifies inventory risk before it becomes a disruption. We chose this to focus attention on replenishment priorities and avoid lost sales.
+* **Forecasted Demand**
+  - Supports planning by projecting future order volume, enabling inventory and staffing decisions that align with expected demand.
+* **Delay Feature Importance**
+  - Highlights the most actionable delay drivers, so operations teams know where to invest process or labor improvements first.
+
+---
+
 ## 📊 Dashboard Architecture & Key Visuals
 
 ### Page 1: Executive Operations Dashboard
